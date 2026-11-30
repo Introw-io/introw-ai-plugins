@@ -1,7 +1,7 @@
 {
   "name": "introw",
-  "version": "1.0.1",
-  "description": "Ask about and act on your partner program: partners, deals, commissions, goals. Introw is the PRM built into HubSpot and Salesforce.",
+  "version": "1.0.2",
+  "description": "Ask about and act on your partner program: partners, deals, commissions, goals. Introw is the Agentic PRM built into your revenue systems.",
   "mcpServers": {
     "introw": {
       "httpUrl": "https://app.introw.io/api/mcp"

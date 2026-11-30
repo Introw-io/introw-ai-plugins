@@ -2,7 +2,7 @@
 
 Ask about and act on your partner program from Cursor or Gemini CLI: partners, deals, commissions, goals.
 
-[Introw](https://www.introw.io) is the agentic PRM and partner portal built into HubSpot and Salesforce.
+[Introw](https://www.introw.io) is the Agentic PRM built into your revenue systems.
 This repository connects your AI assistant to the Introw MCP server, so your partner program becomes something you ask about and act on in plain language, with every answer read live from your CRM.
 
 ## What you can do

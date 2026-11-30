@@ -1,0 +1,12 @@
+{
+  "name": "introw",
+  "version": "1.0.0",
+  "description": "Ask about and act on your partner program: partners, deals, commissions, goals. Introw is the PRM built into HubSpot and Salesforce.",
+  "author": { "name": "Introw", "email": "support@introw.io" },
+  "homepage": "https://www.introw.io",
+  "repository": "https://github.com/Introw-io/introw-ai-plugins",
+  "license": "MIT",
+  "keywords": ["partner management", "prm", "partnerships", "hubspot", "salesforce", "mcp"],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json"
+}
